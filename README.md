@@ -17,7 +17,7 @@ Quick answers with live counts: [who is hiring in finance and law right now](htt
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
 | *Members only* | Vice President, Portfolio Management- Global Insights Lab, Financial Planner | New York | 5+ yrs | 2026-12-18 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
-| *Members only* | 2028 Point72 Academy Investment Analyst Summer Internship Program - US | United States | 2028 Summer Intern | 2026-12-18 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
+| *Members only* | 2028 Academy Investment Analyst Summer Internship Program - US | United States | 2028 Summer Intern | 2026-12-18 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
 | *Members only* | Cubist Portfolio Manager | New York | 10+ yrs | 2026-12-18 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
 | *Members only* | Quantitative Analyst, Private Credit | New York | 1+ yr | 2026-12-18 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
 | *Members only* | AM-Asset Management | Mumbai | New Grad | 2026-12-18 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
@@ -29,7 +29,7 @@ Quick answers with live counts: [who is hiring in finance and law right now](htt
 | *Members only* | Full Stack Development Intern, Full-time Internship (Jan - June 2027) | Quincy | 2027 Summer Intern | 2026-12-18 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
 | *Members only* | Associate, Life Sciences | New York - Park Avenue | 2+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
 | *Members only* | Asset Management Associate | United States | 2+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
-| *Members only* | Vice President, Private Funds Legal Counsel - | New York | 5+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
+| *Members only* | Vice President, Private Funds Legal Counsel | New York | 5+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
 | *Members only* | Sales Enablement- Summer internship - CRD | Burlington Massachusetts | Intern | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
 | *Members only* | Manager, ABF Fund Finance | Los Angeles | 0-2 yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
 | *Members only* | 2027 Summer Internships: Investment | Los Angeles | 2027 FT Grad | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
