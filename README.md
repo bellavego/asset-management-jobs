@@ -1,6 +1,6 @@
 # Asset Management and Private Markets Jobs
 
-**537 open roles at 202 employers** · updated December 23, 2026
+**537 open roles at 202 employers** · updated December 24, 2026
 
 Asset management, private equity, private credit and fund roles at asset managers and alternative investment firms.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Creative Financial Staffing (via Creative Financial Staffing) (32), Goldman Sachs (28), EY (17), Ares Management (14), Ascension Search Partners (12), Blackstone (12), Robin Judson Partners (11), iCapital (9)
 
-**67 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs).
+**56 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs).
 
 **Get the new roles that fit you by email, up to twice a day:** [start a 7-day free trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
@@ -89,17 +89,17 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | VP/SVP Portfolio Manager | Providence | 1+ yr | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=asset-management&utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
 | *Members only* | Commercial Deposits Business Development Manager | Riverside | 7+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=private-equity&utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
 | *Members only* | Director of Business Development & Strategic Relationships | Wynnewood | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=private-equity&utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
-| *Members only* | Portfolio Manager I - Specialty Credit | Dallas | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=asset-management&utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
-| *Members only* | Portfolio Manager - TMT | Dallas | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=asset-management&utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
-| *Members only* | Private Equity Solutions Summer Internship | Charlotte | Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=private-equity&utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
-| *Members only* | Asset Management, Global Alternatives Market Strategist, Executive Director | New York | 8+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=asset-management&utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
-| *Members only* | Insurance Investments - Investment Management & Strategy - Analyst | New York | 1+ yr | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=asset-management&utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
-| *Members only* | Finance Manager, Fund Finance | Evanston | 6+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=investment-funds-fund-formation&utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
-| *Members only* | Capital Asset Management Specialist | Denver | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=asset-management&utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
-| *Members only* | Capital Asset Management Specialist | Dallas | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=asset-management&utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
-| *Members only* | Asset & Wealth Management, Asset Finance - Managing Director - New York | New York | 10+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=asset-management&utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
-| *Members only* | Portfolio Analyst l | HQ - San Diego | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=asset-management&utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
-| *Members only* | SAG-Senior Portfolio Manager | Grand Rapids +more | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=asset-management&utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
+| [Texas Capital](https://www.bellavego.com/firms/texas-capital?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) | Portfolio Manager I - Specialty Credit | Dallas | 3+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/texas-capital-portfolio-manager-i-specialty-credit-71874c6?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
+| [Texas Capital](https://www.bellavego.com/firms/texas-capital?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) | Portfolio Manager - TMT | Dallas | 5+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/texas-capital-portfolio-manager-tmt-1ee7a35?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
+| Barings | Private Equity Solutions Summer Internship | Charlotte | Intern | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/barings-private-equity-solutions-summer-internship-f116d0c?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
+| [JPMorgan Chase](https://www.bellavego.com/firms/jpmorgan-chase?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) | Asset Management, Global Alternatives Market Strategist, Executive Director | New York | 8+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/jpmorgan-chase-asset-management-global-alternatives-market-strategist-executive-direc-1ab4fe2?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
+| [KKR](https://www.bellavego.com/firms/kkr?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) | Insurance Investments - Investment Management & Strategy - Analyst | New York | 1+ yr | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/kkr-insurance-investments-investment-management-strategy-analyst-58f41e5?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
+| Magnetar Capital | Finance Manager, Fund Finance | Evanston | 6+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/magnetar-capital-finance-manager-fund-finance-cf31c96?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
+| [Healthpeak](https://www.bellavego.com/firms/healthpeak?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) | Capital Asset Management Specialist | Denver | 0-2 yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/healthpeak-capital-asset-management-specialist-c2a3d5e?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
+| [Healthpeak](https://www.bellavego.com/firms/healthpeak?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) | Capital Asset Management Specialist | Dallas | 0-2 yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/healthpeak-capital-asset-management-specialist-5afd2cd?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
+| [Goldman Sachs](https://www.bellavego.com/firms/goldman-sachs?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) | Asset & Wealth Management, Asset Finance - Managing Director - New York | New York | 10+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/goldman-sachs-asset-wealth-management-asset-finance-managing-director-new-york-78257bf?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
+| Axos | Portfolio Analyst l | HQ - San Diego | 0-2 yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/axos-portfolio-analyst-l-b1c175c?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
+| [Fifth Third](https://www.bellavego.com/firms/fifth-third?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) | SAG-Senior Portfolio Manager | Grand Rapids +more | 5+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/fifth-third-sag-senior-portfolio-manager-b2ea72f?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
 | Pantera Capital | Investment Analyst, Liquid Strategies | New York City | 3+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/pantera-capital-investment-analyst-liquid-strategies-53c32d1?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
 | Teacher Retirement System of Texas (via Growth Equity Interview Guide) | Senior Analyst, Private Equity Buyout | Austin | 1+ yr | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/teacher-retirement-system-of-texas-via-g-senior-analyst-private-equity-buyout-120d55f?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
 | Riverstone Earth (via Growth Equity Interview Guide) | Associate, Private Equity Buyout | New York | 2+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/riverstone-earth-via-growth-equity-inter-associate-private-equity-buyout-2c95e52?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs) |
@@ -438,7 +438,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked once a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
