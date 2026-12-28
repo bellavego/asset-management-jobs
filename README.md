@@ -9,7 +9,7 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (99
 **Closing in the next 7 days (4 jobs)**
 
 - **Dec 31** · [Senior Portfolio Manager](https://www.bellavego.com/jobs/fifth-third-senior-portfolio-manager-966d3c4?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.top-closing) · Fifth Third · Atlanta, GA +1
-- **Dec 31** · [Business Performance Improvement - Director (Finance Transformation)](https://www.bellavego.com/jobs/riveron-business-performance-improvement-director-finance-transformation-8821e6a?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.top-closing) · Riveron · Atlanta, GA · 1 more in the tables below
+- **Dec 31** · [Business Performance Improvement - Director (Finance Transformation)](https://www.bellavego.com/jobs/riveron-business-performance-improvement-director-finance-transformation-8821e6a?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.top-closing) · Riveron · Atlanta, GA · [1 more at Riveron](https://www.bellavego.com/firms/riveron?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.closing-more)
 - **Jan 3** · [PGIM Credit, Investment Research Analyst](https://www.bellavego.com/jobs/prudential-financial-pgim-credit-investment-research-analyst-89cb557?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.top-closing) · Prudential Financial · Newark, NJ
 - [More closing dates](#more-closing-dates)
 
