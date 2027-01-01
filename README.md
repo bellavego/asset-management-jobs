@@ -2,7 +2,7 @@
 
 Asset management, private equity, private credit and fund roles at asset managers and alternative investment firms.
 
-**665 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/asset-management?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.top-search).
+**664 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/asset-management?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 14 newest roles here now ([titles](#new-in-the-last-3-days-14)).
 
@@ -15,7 +15,7 @@ Asset management, private equity, private credit and fund roles at asset manager
 - **Jan 5** · [2028 Private Equity Deal Summer Analyst - Dartmouth](https://www.bellavego.com/jobs/audax-group-2028-private-equity-deal-summer-analyst-dartmouth-80fa353?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.top-closing) · Audax Group · Boston, MA · Summer 2028 · $115K yearly rate
 - [More closing dates](#more-closing-dates)
 
-Jump to: [First jobs, 0-2 years (104)](#first-jobs-0-2-years-104) · [Internships and summer programs (119)](#internships-and-summer-programs-119) · [2-5 years (292)](#2-5-years-292) · [6+ years and senior titles (150)](#6-years-and-senior-titles-150) · [New in the last 3 days (14)](#new-in-the-last-3-days-14)
+Jump to: [First jobs, 0-2 years (104)](#first-jobs-0-2-years-104) · [Internships and summer programs (118)](#internships-and-summer-programs-118) · [2-5 years (292)](#2-5-years-292) · [6+ years and senior titles (150)](#6-years-and-senior-titles-150) · [New in the last 3 days (14)](#new-in-the-last-3-days-14)
 
 **Recent free jobs**
 
@@ -29,7 +29,7 @@ Jump to: [First jobs, 0-2 years (104)](#first-jobs-0-2-years-104) · [Internship
 
 **[Which asset management jobs need no experience?](https://www.bellavego.com/answers/asset-management-jobs-with-no-experience?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.answer)** As of December 31, 2026, BellAveGo lists 86 asset management roles we read as entry-level at 57 employers.
 
-**694 open postings from 308 employers on our board** (679 different jobs; some are posted once per office).
+**693 open postings from 307 employers on our board** (678 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Goldman Sachs (27), EY (16), Ares Management (13), Blackstone (12), Fidelity Investments (10), StepStone Group (8). 353 postings state pay and 15 state a closing date.
 
@@ -158,7 +158,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | Volition Capital | [2027 Analyst](https://www.bellavego.com/jobs/volition-capital-2027-analyst-3db41c8?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.role) | Boston, MA | Class of 2027 |  | Aug 27 | [Apply](https://www.bellavego.com/jobs/volition-capital-2027-analyst-3db41c8?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.apply) |
 | [Kline Hill Partners](https://www.bellavego.com/firms/kline-hill-partners?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.firm) | [Deal Team Analyst, LP-Led Secondaries (June 2027)](https://www.bellavego.com/jobs/kline-hill-partners-deal-team-analyst-lp-led-secondaries-june-2027-5cc6bd1?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.role) | Greenwich, CT | Class of 2027 |  | Aug 4 | [Apply](https://www.bellavego.com/jobs/kline-hill-partners-deal-team-analyst-lp-led-secondaries-june-2027-5cc6bd1?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.apply) |
 
-## Internships and summer programs (119)
+## Internships and summer programs (118)
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
@@ -263,7 +263,6 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [The Brydon Group](https://www.bellavego.com/firms/the-brydon-group?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.firm) | [MBA Summer 2027 Internship (June - Aug.) - Investment or Portfolio Ops.](https://www.bellavego.com/jobs/the-brydon-group-mba-summer-2027-internship-june-aug-investment-or-portfolio-ops-376634c?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.role) | Washington, DC | Summer 2027 | $198K | Nov 4 | [Apply](https://www.bellavego.com/jobs/the-brydon-group-mba-summer-2027-internship-june-aug-investment-or-portfolio-ops-376634c?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.apply) |
 | [StepStone Group](https://www.bellavego.com/firms/stepstone-group/2027-summer?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.firm) | [2027 Venture Capital Summer Analyst](https://www.bellavego.com/jobs/stepstone-group-2027-venture-capital-summer-analyst-0d70bb4?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.role) | Baltimore, MD | Summer 2027 | $70K | Nov 2 | [Apply](https://www.bellavego.com/jobs/stepstone-group-2027-venture-capital-summer-analyst-0d70bb4?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.apply) |
 | TrueBridge Capital Partners | [Summer Analyst, Venture Investing](https://www.bellavego.com/jobs/truebridge-capital-partners-via-growth-e-summer-analyst-venture-investing-25d017b?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.role) | Chapel Hill, NC | Internship |  | Nov 2 | [Apply](https://www.bellavego.com/jobs/truebridge-capital-partners-via-growth-e-summer-analyst-venture-investing-25d017b?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.apply) |
-| Andreessen Horowitz | [Intern, Frontier Venture Strategy](https://www.bellavego.com/jobs/andreessen-horowitz-via-growth-equity-in-intern-frontier-venture-strategy-4a49d0e?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.role) | New York, NY | Internship |  | Nov 2 | [Apply](https://www.bellavego.com/jobs/andreessen-horowitz-via-growth-equity-in-intern-frontier-venture-strategy-4a49d0e?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.apply) |
 | ICONIQ | [2028 Venture & Growth Summer Analyst](https://www.bellavego.com/jobs/iconiq-2028-venture-growth-summer-analyst-4483a12?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.role) | San Francisco, CA | Summer 2028 | $121K | Oct 30 | [Apply](https://www.bellavego.com/jobs/iconiq-2028-venture-growth-summer-analyst-4483a12?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.apply) |
 | TPG | [Intern, Y Analytics - Data Analytics and Reporting](https://www.bellavego.com/jobs/tpg-via-growth-equity-interview-guide-intern-y-analytics-data-analytics-and-reporting-b7552ba?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.role) | San Francisco, CA | Internship |  | Oct 25 | [Apply](https://www.bellavego.com/jobs/tpg-via-growth-equity-interview-guide-intern-y-analytics-data-analytics-and-reporting-b7552ba?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.apply) |
 | TPG | [Intern, Health and Social Impact](https://www.bellavego.com/jobs/tpg-via-growth-equity-interview-guide-intern-health-and-social-impact-d5a1c59?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.role) | San Francisco, CA | Internship |  | Oct 25 | [Apply](https://www.bellavego.com/jobs/tpg-via-growth-equity-interview-guide-intern-health-and-social-impact-d5a1c59?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.apply) |
@@ -463,8 +462,9 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | Accordion | [Vice President (Manager), Finance Transformation](https://www.bellavego.com/jobs/accordion-vice-president-manager-finance-transformation-67e328c?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.role) | Boston, MA +3 | 5+ yrs | $145K-$200K | Dec 9 | [Apply](https://www.bellavego.com/jobs/accordion-vice-president-manager-finance-transformation-67e328c?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.apply) |
 | DWS | [Senior Portfolio Analyst - Listed Infrastructure](https://www.bellavego.com/jobs/dws-senior-portfolio-analyst-listed-infrastructure-7590743?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.role) | Chicago, IL | 3+ yrs (est.) | $138K-$240K | Dec 9 | [Apply](https://www.bellavego.com/jobs/dws-senior-portfolio-analyst-listed-infrastructure-7590743?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.apply) |
 | [Raymond James](https://www.bellavego.com/firms/raymond-james?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.firm) | [External Wholesaler - Raymond James Investment Management - Remote AZ /CO](https://www.bellavego.com/jobs/raymond-james-external-wholesaler-raymond-james-investment-management-remote-az-co-f2157c5?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.role) | Remote | 2+ yrs |  | Dec 9 | [Apply](https://www.bellavego.com/jobs/raymond-james-external-wholesaler-raymond-james-investment-management-remote-az-co-f2157c5?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.apply) |
+| [Nuveen](https://www.bellavego.com/firms/nuveen?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.firm) | [Sr. Dir, Listed Real Assets Senior Analyst - Midstream Energy and Utilities](https://www.bellavego.com/jobs/nuveen-sr-dir-listed-real-assets-senior-analyst-midstream-energy-and-utilitie-474b5bc?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.role) | Minneapolis, MN | 3+ yrs (est.) | $287K | Dec 8 | [Apply](https://www.bellavego.com/jobs/nuveen-sr-dir-listed-real-assets-senior-analyst-midstream-energy-and-utilitie-474b5bc?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.apply) |
 
-…and 118 more on [BellAveGo](https://www.bellavego.com/finance/asset-management?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.more).
+…and 117 more on [BellAveGo](https://www.bellavego.com/finance/asset-management?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.more).
 
 ## 6+ years and senior titles (150)
 
@@ -514,11 +514,11 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [Chicago Finance Jobs](../../../chicago-finance-jobs)
 - [Boston Finance Jobs](../../../boston-finance-jobs)
 - [Equity Research Jobs](../../../equity-research-jobs)
+- [Wealth Management Jobs](../../../wealth-management-jobs)
 - [California Finance Jobs](../../../california-finance-jobs)
 - [Texas Finance Jobs](../../../texas-finance-jobs)
 - [Private Equity Jobs and Internships](../../../private-equity-jobs)
 - [Private Credit and Direct Lending Jobs](../../../private-credit-jobs)
-- [Sales and Trading Jobs](../../../sales-and-trading-jobs)
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
