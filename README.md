@@ -29,12 +29,6 @@ Jump to: [First jobs, 0-2 years (100)](#first-jobs-0-2-years-100) · [Internship
 
 **[Which asset management jobs need no experience?](https://www.bellavego.com/answers/asset-management-jobs-with-no-experience?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.answer)** As of December 31, 2026, BellAveGo lists 86 asset management roles we read as entry-level at 57 employers.
 
-**693 open postings from 307 employers on our board** (678 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Goldman Sachs (27), EY (16), Ares Management (13), Blackstone (12), Fidelity Investments (10), StepStone Group (8). 353 postings state pay and 11 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/asset-management-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
 ## More closing dates
 
 | Closes | Employer | Roles |
@@ -487,6 +481,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 | Associate, Multi-Asset Portfolio Manager | San Francisco, CA | 5+ yrs (est.) | [Opens Jan 1](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=3de2c1d&utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.locked-trial) |
 | Senior Research Analyst - Non-Investment Grade Credit | Chicago, IL | 5+ yrs | [Opens Jan 1](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=0c10212&utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.locked-trial) |
 | Sr Portfolio Manager - Healthcare | Dallas, TX | 8+ yrs | [Opens Jan 1](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=3eee497&utm_source=github&utm_medium=list&utm_campaign=asset-management-jobs&utm_content=asset-management-jobs.locked-trial) |
+
+## This list in numbers
+
+**693 open postings from 307 employers on our board** (678 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Goldman Sachs (27), EY (16), Ares Management (13), Blackstone (12), Fidelity Investments (10), StepStone Group (8). 353 postings state pay and 11 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/asset-management-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
